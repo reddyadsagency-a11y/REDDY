@@ -1,4 +1,7 @@
-python-telegram-bot
-requests
-python-dotenv
+pyrofork
+tgcrypto==1.2.5
+motor
+aiohttp
+Flask
+gunicorn
 aiohttp
