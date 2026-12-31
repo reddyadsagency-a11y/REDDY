@@ -1,7 +1,5 @@
-pyrofork
-tgcrypto==1.2.5
-motor
-aiohttp
-Flask
-gunicorn
-aiohttp
+python-telegram-bot==22.5
+requests==2.32.5
+aiohttp==3.13.2
+python-dotenv==1.2.1
+httpx==0.28.1
